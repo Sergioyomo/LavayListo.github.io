@@ -16,7 +16,7 @@
 </header>
 <main id="principal">
 <section class="bloque estrecho" aria-labelledby="t-res">
-  <h1 id="t-res">Book pick-up</h1>
+  <h1 id="t-res">Programar recogida</h1>
   <p class="aviso-nav" hidden></p>
   <ol class="progreso" aria-label="Progreso de la reserva"><li data-paso="1">Servicio y fecha</li><li data-paso="2">Tus datos</li><li data-paso="3">Confirmar</li></ol>
   <form class="asistente" novalidate>
@@ -25,7 +25,7 @@
       <div class="campo"><label for="servicio">Servicio</label><select id="servicio" name="servicio" required><option value="">Elige un servicio</option><option value="edredon-nordico">Edredón nórdico (18,00 €)</option><option value="colada-de-8-kg">Colada de 8 kg (12,00 €)</option><option value="traje-de-caballero">Traje de caballero (14,00 €)</option><option value="planchado-por-prendas">Planchado por prendas (1,50 €)</option><option value="vestido-de-fiesta">Vestido de fiesta (22,00 €)</option><option value="arreglos-de-costura">Arreglos de costura (8,00 €)</option></select><p class="error" hidden></p></div>
       <div class="campo"><label for="fecha">Fecha</label><input id="fecha" name="fecha" type="date" min="2026-12-01" required aria-describedby="ayuda-fecha"><p class="ayuda" id="ayuda-fecha">Abrimos de lunes a sábado.</p><p class="error" id="err-fecha" hidden></p></div>
       <div class="campo"><label for="hora">Hora</label><select id="hora" name="hora" required><option value="">Elige una hora</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>17:30</option><option>18:30</option><option>19:30</option></select><p class="error" hidden></p></div>
-      <div class="acciones"><button type="button" class="boton siguiente">Next</button></div>
+      <div class="acciones"><button type="button" class="boton siguiente">Siguiente</button></div>
     </fieldset>
     <fieldset class="paso" data-paso="2" hidden>
       <legend>Tus datos</legend><p class="paso-n">Paso 2 de 3</p>
@@ -37,7 +37,7 @@
 <div class="campo"><label for="origen">¿Cómo nos has conocido?</label><select id="origen" name="origen" required><option value="">Elige una opción</option><option>Redes sociales</option><option>Un amigo</option><option>Buscador</option><option>Otro</option></select></div>
 <div class="campo"><label for="obs">Observaciones</label><textarea id="obs" name="obs" rows="3"></textarea></div>
 
-      <div class="acciones"><button type="button" class="boton secundario atras">Back</button><button type="button" class="boton siguiente">Next</button></div>
+      <div class="acciones"><button type="button" class="boton secundario atras">Atras</button><button type="button" class="boton siguiente">Siguiente</button></div>
     </fieldset>
     <fieldset class="paso" data-paso="3" hidden>
       <legend>Revisa y confirma</legend><p class="paso-n">Paso 3 de 3</p>
@@ -50,7 +50,7 @@
         <tr class="total"><th scope="row">Total</th><td class="num r-total"></td></tr>
       </tbody></table>
       <p class="nota">Puedes cancelar gratis hasta 24 horas antes.</p>
-      <div class="acciones"><button type="button" class="boton secundario atras">Back</button><button type="button" class="boton secundario reiniciar">Empezar de nuevo</button><button type="submit" class="boton confirmar">Confirm pick-up</button></div>
+      <div class="acciones"><button type="button" class="boton secundario atras">Atras</button><button type="button" class="boton secundario reiniciar">Empezar de nuevo</button><button type="submit" class="boton confirmar">Comfirmar recogida</button></div>
     </fieldset>
     <div class="confirmacion" hidden tabindex="-1"></div>
   </form>
